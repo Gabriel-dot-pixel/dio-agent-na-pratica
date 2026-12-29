@@ -74,24 +74,26 @@ Objetivo: [tirar uma ideia do papel].
 
 ## Minha entrega
 
-Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada passo, sem dados pessoais.
-
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+<img width="460" height="84" alt="image" src="https://github.com/user-attachments/assets/f2bfcc1c-b81f-4942-b6c5-0dc5e83f0e75" />
+
+<img width="754" height="458" alt="image" src="https://github.com/user-attachments/assets/db06895b-14ea-4b23-98c5-dc3edc56b103" />
 
 ### Estudar
 
-_Cole o print da explicação._
+<img width="775" height="388" alt="image" src="https://github.com/user-attachments/assets/6038568d-38ed-49cf-b65a-e86b9ae9ee5e" />
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+<img width="475" height="232" alt="image" src="https://github.com/user-attachments/assets/2e9cd9d4-ac23-4f59-ac59-22c88ac3c103" />
+
+<img width="753" height="401" alt="image" src="https://github.com/user-attachments/assets/74fe2aa6-1069-48bc-8a53-3e98ad6d909f" />
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+<img width="762" height="301" alt="image" src="https://github.com/user-attachments/assets/8bd632cc-99b2-42cd-bded-af2f08edfc22" />
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Foi muito bom me aprofundar mais no conceito de IA, em saber que a IA tem um potencial muito maior do que só responder duvidas ocasionais ou somente gerar uma imagem, é muito interessante saber o nivel de interação que a IA pode ter com a minha máquina a ponto de criar arquivos, modificar pastas e até ler paginas do browser pra auxiliar nos meus projetos
